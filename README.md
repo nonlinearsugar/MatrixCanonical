@@ -14,11 +14,12 @@
 
 A standalone, zero-daemon, **100% offline GPU digital-rain screensaver for Windows 11 (`.scr`), macOS (`MatrixCalmonical.app` + CLI), Linux (`x64` & `ARM64`), Android (`.apk` + OS `DreamService` Screensaver), and iOS / iPadOS (`.ipa`)** powered by Jeremy Sachs' canonical [`Rezmason/matrix`](https://github.com/Rezmason/matrix) shader engine — named **MatrixCalmonical** for its dual design: **Calm Ambient** by default for peaceful everyday screensaving, and **1:1 Canonical** on demand for authentic film speeds, density, and CRT glow. Engineered with **120Hz+ multi-monitor & ProMotion/LTPO VSync**, **automatic OLED burn-in protection**, **16 presets** spanning the *Matrix* films, *The Animatrix*, and upstream *Rezmason* variants, and an optional **100% local OS-guarded Audio & Tag-Indexed Music Library layer** (off by default, with immediate audio/GPU cutoff on OS monitor sleep or screen lock).
 
-[![Click to Play Full-Resolution 64-Second 120fps AV1 Showcase (All 16 Modes)](docs/images/hero-operator.webp)](https://nonlinearsugar.github.io/MatrixCalmonical/?play=showcase)
+[![Click to Play Full-Resolution 64-Second 120fps AV1 Showcase — Calmonical Default & 1:1 Canonical Speeds](docs/images/hero-operator.webp)](https://nonlinearsugar.github.io/MatrixCalmonical/?play=showcase)
 
-> **▶ Play Full-Resolution 120fps 10-Bit AV1 Video (`64s` · All 16 Modes @ `4.0s` each, Ordered by Popularity):**
-> - [**Click here (or click the preview above) to play the full-resolution 64-second 120fps AV1 Showcase immediately in your browser**](https://nonlinearsugar.github.io/MatrixCalmonical/?play=showcase) *(with clickable chapter jumps for all 16 modes)*.
-> - [**Open the Interactive 16-Mode Hover-Video Gallery (`15 seconds` of 120fps AV1 video per mode on mouseover)**](https://nonlinearsugar.github.io/MatrixCalmonical/#presets).
+> **▶ Compare Calmonical (Default) & 1:1 Canonical Film Speeds Live in 120fps 10-Bit AV1 (`64s` Showcase + `15s` Hover Gallery):**
+> - [**▶ Play 64-Second 120fps AV1 Showcase — Calmonical Speeds (Default Calm Ambient)**](https://nonlinearsugar.github.io/MatrixCalmonical/?play=showcase) *(4.0s per mode across all 16 modes, ordered by popularity)*.
+> - [**⚡ Play 64-Second 120fps AV1 Showcase — 1:1 Canonical Upstream Film Speeds**](https://nonlinearsugar.github.io/MatrixCalmonical/?mode=canonical&play=showcase) *(toggle live mid-video or press `M` to A/B compare speeds at the exact same timestamp)*.
+> - [**🎛 Open the Interactive 16-Mode Hover-Video Gallery (`15s` of 120fps AV1 video per mode · defaults to Calmonical with live `Calmonical ↔ 1:1 Canonical` toggle)**](https://nonlinearsugar.github.io/MatrixCalmonical/#presets).
 
 ---
 
@@ -123,9 +124,9 @@ Audio is **Off (Muted) by default**, runs **only on your primary monitor**, **st
 
 ---
 
-## Visual Presets Gallery (All 16 Modes — Ordered by Popularity)
+## Visual Presets Gallery (All 16 Modes — Ordered by Popularity · Defaults to Calmonical)
 
-> **▶ Hover-to-Play `15s` 120fps AV1 Video Per Mode:** GitHub disables `<video>` hover scripts inside Markdown READMEs — open the [**Interactive Visual Presets Gallery (`nonlinearsugar.github.io/MatrixCalmonical/#presets`)**](https://nonlinearsugar.github.io/MatrixCalmonical/#presets) to play **15 seconds of live 120fps 10-bit AV1 GPU video whenever you mouse over any screenshot**, or click any preset card below to jump straight to its live 15-second video!
+> **▶ Hover-to-Play `15s` 120fps AV1 Video in Both Calmonical (Default) & 1:1 Canonical Speeds:** GitHub disables `<video>` hover scripts inside Markdown READMEs — open the [**Interactive Visual Presets Gallery (`nonlinearsugar.github.io/MatrixCalmonical/#presets`)**](https://nonlinearsugar.github.io/MatrixCalmonical/#presets) to play **15 seconds of live 120fps 10-bit AV1 GPU video on mouseover** (defaulting to **Calmonical** with one-click global or per-card **`Calmonical ↔ 1:1 Canonical`** speed comparison), or click any Calmonical preview card below!
 
 | `#1` *The Matrix* (1999) — `operator` | `#2` *The Matrix Reloaded* (2003) — `classic` |
 | :---: | :---: |
